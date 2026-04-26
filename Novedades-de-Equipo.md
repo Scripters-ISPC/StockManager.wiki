@@ -1,8 +1,8 @@
 ## 👥 Integrantes del Equipo
 
-*   👩 **Angelo Yamila Belen** — [://github.com](https://://github.com)
-*   👨 **Catalas Luis Gerardo** — [://github.com](https://://github.com)
-*   👨 **Delebecq Santiago Ezequiel** — [://github.com](https://://github.com)
-*   👩 **Mazur Luciana del Milagro** — [://github.com](https://://github.com)
-*   👨 **Murua Hector Marcelo** — [://github.com](https://://github.com)
-*   👨 **Ortega Santiago** — [://github.com](https://://github.com)
+*   👩 **Angelo Yamila Belen** — [github.com/Belu-2004](https://github.com/Belu-2004)
+*   👨 **Catalas Luis Gerardo** — [github.com/geracatalas](https://github.com/geracatalas)
+*   👨 **Delebecq Santiago Ezequiel** — [github.com/Santidele22](https://github.com/Santidele22)
+*   👩 **Mazur Luciana del Milagro** — [github.com/LucianaMazur](https://github.com/LucianaMazur)
+*   👨 **Murua Hector Marcelo** — [github.com/CheloMurua](https://github.com/CheloMurua)
+*   👨 **Ortega Santiago** — [github.com/Santi-Primero](https://github.com/Santi-Primero)
