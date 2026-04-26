@@ -13,4 +13,4 @@ Para garantizar la eficiencia operativa, el sistema se centra en el monitoreo de
 *   **Frecuencia de pedidos:** Seguimiento de la periodicidad de reposición para optimizar la logística interna.
 
 ---
-> 🎓 **Nota:** Este proyecto se desarrolla en el marco del programa de estudios de nuestra institución (ISPC) como una solución práctica a problemas de gestión logística.
+> 🎓 [!NOTE] Este proyecto se desarrolla en el marco del programa de estudios de nuestra institución (ISPC) como una solución práctica a problemas de gestión logística.
